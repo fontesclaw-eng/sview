@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sintonia</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="number" hidden></div>
+
+<div id="status" hidden><b></b><span></span></div>
+
+<section id="dial" hidden>
+  <div class="near" id="dialUp"></div>
+  <div class="now">
+    <div class="num" id="dialNum"></div>
+    <div class="who"><div class="name" id="dialName"></div><div class="meta" id="dialMeta"></div></div>
+  </div>
+  <div class="near" id="dialDown"></div>
+  <div class="bar"><i></i></div>
+</section>
+
+<section id="guide" hidden>
+  <nav id="cats"><div class="track"></div></nav>
+  <main id="list"><header><h1></h1><span></span></header><div class="view"><div class="track"></div></div><p id="empty" hidden></p></main>
+  <footer id="hints"></footer>
+</section>
+
+<div id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
